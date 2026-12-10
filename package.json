@@ -1,0 +1,7 @@
+{
+  "name": "thanh-pho-sau-0-gio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "E-Magazine tiếng Việt — Một đêm, nhiều nhịp sống",
+  "scripts": { "check": "node --check dist/app.js" }
+}

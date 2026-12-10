@@ -1,0 +1,25 @@
+<section class="sg-map" aria-labelledby="sg-map-heading">
+  <div class="sg-map-wrap">
+    <header class="sg-map-header"><p class="eyebrow">Bản đồ đêm · Hà Nội</p><h2 id="sg-map-heading">Những nơi còn thức</h2></header>
+    <div class="sg-map-grid">
+      <div class="sg-map-visual">
+        <div class="sg-map-views" role="group" aria-label="Phạm vi bản đồ">
+          <button type="button" data-view-choice="overview" aria-pressed="true">Toàn cảnh</button>
+          <button type="button" data-view-choice="quarter" aria-pressed="false">Khu phố cổ</button>
+        </div>
+        <div class="sg-map-drawing" data-map-view="overview"><img src="./assets/ha-noi-overview.webp" width="1400" height="1000" loading="lazy" alt="Bản đồ Hà Nội từ Hồ Tây đến phố cổ và sông Hồng."><span class="sg-map-north" aria-label="Hướng Bắc">↑ Bắc</span><a class="sg-map-cluster" href="#loi-mo" style="--x:69.265%;--y:79.072%" aria-label="Xem 5 điểm ở khu phố cổ">Phố cổ <span>5 điểm</span></a><a class="sg-pin" style="--x:32.742%;--y:10.05%" aria-label="05:15, Chợ hoa Quảng Bá" href="#binh-minh" data-time="05:15" data-name="Chợ hoa Quảng Bá" data-desc="Theo hai buổi chợ trên đường Âu Cơ: một đêm thường và một buổi giáp Tết."><span>6</span></a></div>
+        <div class="sg-map-drawing" data-map-view="quarter" hidden><img src="./assets/ha-noi-quarter.webp" width="1400" height="1000" loading="lazy" alt="Bản đồ chi tiết khu phố cổ, hồ Gươm và cầu Long Biên."><span class="sg-map-north" aria-label="Hướng Bắc">↑ Bắc</span><a class="sg-pin" style="--x:43.773%;--y:79.862%" aria-label="00:00, Hồ Gươm" href="#loi-mo" data-time="00:00" data-name="Hồ Gươm" data-desc="Bắt đầu bên hồ, nhìn về Tháp Rùa giữa mặt nước."><span>1</span></a>
+<a class="sg-pin" style="--x:42.695%;--y:53.176%" aria-label="00:45, Phố Tạ Hiện" href="#nhung-cuoc-hen" data-time="00:45" data-name="Phố Tạ Hiện" data-desc="Nhìn lại cuộc hẹn trước nửa đêm ở ngã tư Tạ Hiện – Lương Ngọc Quyến."><span>2</span></a>
+<a class="sg-pin" style="--x:38.431%;--y:22.045%" aria-label="01:30, Chợ đầu mối Long Biên" href="#ca-lam-dem" data-time="01:30" data-name="Chợ đầu mối Long Biên" data-desc="Theo ca bốc dỡ và những chuyến trái cây về chợ lúc khuya."><span>3</span></a>
+<a class="sg-pin" style="--x:32.791%;--y:43.139%" aria-label="02:30, Phố Hàng Chiếu" href="#quan-khuya" data-time="02:30" data-name="Phố Hàng Chiếu" data-desc="Tìm lại câu chuyện gánh phở khuya ở khu phố cổ."><span>4</span></a>
+<a class="sg-pin" style="--x:71.774%;--y:10.771%" aria-label="04:00, Cầu Long Biên" href="#khoang-lang" data-time="04:00" data-name="Cầu Long Biên" data-desc="Khám phá công việc của anh Nguyễn Giám Khảo và đội tuần cầu trong ca trực đêm."><span>5</span></a></div>
+      </div>
+      <div class="sg-map-detail">
+        <div><label for="sg-stop">Chọn một địa điểm</label><select id="sg-stop"><option value="0">1. 00:00 · Hồ Gươm</option><option value="1">2. 00:45 · Phố Tạ Hiện</option><option value="2">3. 01:30 · Chợ đầu mối Long Biên</option><option value="3">4. 02:30 · Phố Hàng Chiếu</option><option value="4">5. 04:00 · Cầu Long Biên</option><option value="5">6. 05:15 · Chợ hoa Quảng Bá</option></select></div>
+        <div class="sg-map-story" aria-live="polite" aria-atomic="true"><p id="sg-map-time">00:00</p><h3 id="sg-map-place">Hồ Gươm</h3><p id="sg-map-desc">Bắt đầu bên hồ, nhìn về Tháp Rùa giữa mặt nước.</p></div>
+        <a id="sg-map-go" href="#loi-mo">Đọc chương 00:00</a>
+      </div>
+    </div>
+    <p class="sg-map-caption">Chọn một điểm để xem chương tương ứng. Các số đánh dấu thứ tự kể chuyện. Nền bản đồ từ <a href="https://openfreemap.org/">OpenFreeMap</a> và <a href="https://openmaptiles.org/">© OpenMapTiles</a>. <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a>.</p>
+  </div>
+</section>

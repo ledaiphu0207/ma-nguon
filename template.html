@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080e16">
+  <meta name="description" content="Hà Nội từ nửa đêm đến bình minh. E-Magazine thị giác về những cuộc hẹn, ca làm và khoảng lặng của thành phố từ sau nửa đêm đến bình minh.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:title" content="Thành phố sau 0 giờ — Hà Nội từ nửa đêm đến bình minh">
+  <meta property="og:description" content="Đi qua một đêm của thành phố, từ những ánh đèn còn thức đến khoảnh khắc bình minh.">
+  <meta property="og:image" content="https://thanh-pho-sau-0-gio-thai.h-i-ng-i-ngh-3215.chatgpt.site/assets/ho-guom-toan-canh.webp">
+  <title>Thành phố sau 0 giờ — Hà Nội từ nửa đêm đến bình minh</title>
+  <link rel="canonical" href="https://thanh-pho-sau-0-gio-thai.h-i-ng-i-ngh-3215.chatgpt.site/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" media="(max-width:650px)" href="./assets/ho-guom-doc.webp" as="image" fetchpriority="high">
+  <link rel="preload" media="(min-width:651px)" href="./assets/ho-guom-toan-canh.webp" as="image" imagesrcset="./assets/ho-guom-toan-canh-small.webp 640w, ./assets/ho-guom-toan-canh.webp {{cover_w}}w" imagesizes="100vw" fetchpriority="high">
+  <link rel="preload" href="./assets/fonts/newsreader-400-normal.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./styles.css?v=30">
+  <script src="./app.js?v=30" defer></script>
+<link rel="stylesheet" href="./atlas.css?v=28"><script src="./atlas.js?v=28" defer></script></head>
+<body>
+  <a class="skip-link" href="#loi-mo">Bỏ qua để đọc nội dung</a>
+  <div id="reading-progress" role="progressbar" aria-label="Tiến độ đọc" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+  <header class="site-header" id="site-header">
+    <a href="#trang-bia" class="brand" aria-label="Thành phố sau 0 giờ — về trang bìa"><span class="brand-orbit" aria-hidden="true"></span>SAU 0 GIỜ</a>
+    <span class="header-caption">Hà Nội từ nửa đêm đến bình minh</span>
+    <div class="header-controls">
+      <button class="header-control" id="sound-toggle" aria-label="Bật âm · Hồ Gươm" aria-pressed="false"><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span><span id="sound-label">Bật âm</span></button>
+      <audio id="chapter-audio" loop preload="none"></audio>
+      <span class="header-divider" aria-hidden="true"></span>
+      <button class="header-control" id="menu-open" aria-controls="chapter-dialog" aria-expanded="false" aria-haspopup="dialog">Mục lục <span class="menu-mark" aria-hidden="true"></span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="trang-bia" data-cover data-chapter="cover" data-time="00:00" data-title="Bắt đầu một đêm" aria-labelledby="magazine-title">
+      <picture><source media="(max-width:650px)" srcset="./assets/ho-guom-doc.webp"><img class="hero-image" src="./assets/ho-guom-toan-canh.webp" srcset="./assets/ho-guom-toan-canh-small.webp 640w, ./assets/ho-guom-toan-canh.webp {{cover_w}}w" sizes="(max-width: 650px) 100vw, 100vw" width="{{cover_w}}" height="{{cover_h}}" alt="Tháp Rùa sáng đèn bên hồ Gươm, ánh sáng phản chiếu xuống mặt nước." fetchpriority="high"></picture>
+      <div class="hero-content">
+        <p class="hero-kicker eyebrow amber">Ấn bản chính thức   /   Hà Nội</p>
+        <h1 id="magazine-title"><span>Thành phố</span> <span>sau 0 giờ</span></h1>
+        <p class="hero-description">{{intro}}</p>
+        <div class="hero-actions"><a class="text-link" href="#loi-mo">Bắt đầu hành trình</a><a id="resume-reading" class="resume-link" href="#loi-mo" hidden>Tiếp tục đọc</a><button class="zoom-photo cover-gallery" aria-label="Mở toàn cảnh và bộ ảnh xuyên đêm" data-full="./assets/ho-guom-toan-canh.webp" data-caption="{{cover_caption}} · {{cover_credit}}"><img src="./assets/ho-guom-toan-canh-small.webp" alt="{{cover_alt}}" hidden> Xem bộ ảnh <span aria-hidden="true">⤢</span></button></div>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="hero-bottom-left"><span class="vertical-rule" aria-hidden="true"></span><p>Hồ Gươm — Chợ hoa Quảng Bá<br>Sáu điểm dừng trong đêm</p></div>
+        <div class="hero-clock"><p class="eyebrow">Giờ địa phương<br>Hà Nội</p><time>00:00</time></div>
+      </div>
+    </section>
+    <div class="cover-byline">{{cover_caption}} &nbsp; {{cover_attribution}}</div>
+    <nav class="timeline" aria-label="Đi tới các chương">
+      <div class="shell timeline-inner">
+        <a class="chapter-link" href="#loi-mo" aria-label="00:00 — {{title_0}}"><time>00:00</time><span>Hồ Gươm</span></a>
+        <a class="chapter-link" href="#nhung-cuoc-hen" aria-label="00:45 — Phố Tạ Hiện"><time>00:45</time><span>Phố Tạ Hiện</span></a>
+        <a class="chapter-link" href="#ca-lam-dem" aria-label="01:30 — {{title_2}}"><time>01:30</time><span>Chợ Long Biên</span></a>
+        <a class="chapter-link" href="#quan-khuya" aria-label="02:30 — Phố Hàng Chiếu"><time>02:30</time><span>Phố Hàng Chiếu</span></a>
+        <a class="chapter-link" href="#khoang-lang" aria-label="04:00 — {{title_4}}"><time>04:00</time><span>Cầu Long Biên</span></a>
+        <a class="chapter-link" href="#binh-minh" aria-label="05:15 — Chợ hoa Quảng Bá"><time>05:15</time><span>Chợ hoa Quảng Bá</span></a>
+      </div>
+    </nav>
+    <article aria-label="Hà Nội từ nửa đêm đến bình minh">
+{{chapters}}
+      <section class="ending" id="loi-ket" data-chapter="ending" data-time="05:15" data-title="Khi hoa về đến phố" aria-labelledby="ending-title"><div class="shell"><p class="eyebrow">Khép lại hành trình</p><h2 id="ending-title">Khi hoa về đến phố</h2><div class="reading-copy"><p>{{closing}}</p></div><div class="ending-rule" aria-hidden="true"></div><p class="ending-signature">Một đêm. Nhiều nhịp sống.</p><div class="ending-actions"><a href="#trang-bia" id="back-top" class="text-link">Trở lại đầu đêm</a><button id="share-button" class="text-link">Chia sẻ câu chuyện</button></div><div id="share-fallback" hidden><a class="text-link" id="share-link">Liên kết đến câu chuyện</a></div></div></section>
+    </article>
+  </main>
+  <footer class="site-footer" id="ve-tac-pham" aria-labelledby="credits-title">
+    <div class="shell">
+      <div class="footer-top">
+        <div>
+          <p class="eyebrow">E-Magazine · Tư liệu &amp; thực hiện</p>
+          <h2 class="footer-title" id="credits-title">Thành phố sau 0 giờ</h2>
+        </div>
+        <div class="footer-sources">
+          <p class="footer-note">Sáu mốc giờ nối những ghi chép báo chí về Hà Nội qua nhiều năm. Bạn có thể xem nguồn bài viết ngay trong từng chương.</p>
+          <p class="footer-note">Chú thích ảnh và đồ họa ghi tác giả và nguồn gốc. Ảnh trên trang dùng định dạng WebP. Âm thanh minh họa được phối từ các bản thu.</p>
+          <details class="audio-credits"><summary>Giấy phép ảnh và dữ liệu bản đồ</summary><ul>{{image_licenses}}<li>Dữ liệu bản đồ © <a href="https://www.openstreetmap.org/copyright">cộng tác viên OpenStreetMap</a>.</li></ul></details>
+          {{audio_credits}}
+        </div>
+      </div>
+      <div class="footer-bottom"><span>Được kể bằng chữ, ảnh và những khoảng lặng.</span><span>SAU 0 GIỜ · 2026</span></div>
+    </div>
+  </footer>
+  <div class="reading-status" aria-label="Vị trí đọc"><time id="chapter-time">00:00</time><span id="chapter-name">Hà Nội</span><span class="reading-status-line" aria-hidden="true"></span><span id="read-percent">0%</span></div>
+  <dialog id="chapter-dialog" class="chapter-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><p class="eyebrow amber">SAU 0 GIỜ</p><button class="close-button" id="menu-close" aria-label="Đóng mục lục" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div><h2 class="dialog-title" id="dialog-title">Đi qua một đêm.</h2><nav class="dialog-nav" aria-label="Mục lục đầy đủ"><a class="dialog-link" href="#loi-mo"><time>00:00</time><span>{{title_0}}</span></a><a class="dialog-link" href="#nhung-cuoc-hen"><time>00:45</time><span>{{title_1}}</span></a><a class="dialog-link" href="#ca-lam-dem"><time>01:30</time><span>{{title_2}}</span></a><a class="dialog-link" href="#quan-khuya"><time>02:30</time><span>{{title_3}}</span></a><a class="dialog-link" href="#khoang-lang"><time>04:00</time><span>{{title_4}}</span></a><a class="dialog-link" href="#binh-minh"><time>05:15</time><span>{{title_5}}</span></a></nav><div class="dialog-settings"><p>Cỡ chữ bài đọc</p><div class="font-tools"><button id="font-down" aria-label="Giảm cỡ chữ">A−</button><button id="font-reset">Đặt lại</button><button id="font-up" aria-label="Tăng cỡ chữ">A+</button></div></div><p class="dialog-note">Mốc thời gian là nhịp kể của tác phẩm. Các hoạt động ngoài đời có thể diễn ra đồng thời.</p></dialog>
+  <dialog id="photo-dialog" class="gallery" aria-label="Bộ ảnh xuyên đêm"><div class="gallery-bar"><span>Bộ tư liệu xuyên đêm</span><button id="gallery-zoom" aria-pressed="false">Phóng to</button><button id="gallery-close" autofocus>Đóng</button></div><div class="gallery-window" id="gallery-window" tabindex="0" aria-label="Vùng xem ảnh"><img id="gallery-image" alt=""></div><p id="gallery-caption" aria-live="polite"></p><div class="gallery-nav"><button id="gallery-prev">Ảnh trước</button><button id="gallery-next">Ảnh sau</button></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
